@@ -10,7 +10,7 @@ sidebar_position: 1
 
 |硬件要求 | 模型选择 | 性能 Benchmark |
 |:---|:---|:---|
-| RDK X5<br/>USB 摄像头 | 人体检测：[fastrcnn](https://developer.d-robotics.cc/tros_doc/boxs/body/mono2d_body_detection?v=3.5.0&p=RDK+X5)<br/>人手关键点检测：[handLMKs](https://developer.d-robotics.cc/tros_doc/boxs/body/hand_lmk_detection?v=3.5.0&p=RDK+X5)<br/>手势识别：[gestureDet](https://developer.d-robotics.cc/tros_doc/boxs/body/hand_gesture_detection?v=3.5.0&p=RDK+X5) | fastrcnn：125.21fps<br/>handLMKs：948fps<br/>gestureDet：1252.44fps |
+| RDK X5<br/>USB 摄像头 | 人体检测：[fastrcnn](https://developer.d-robotics.cc/tros_doc/boxs/body/mono2d_body_detection?v=3.5.0&p=RDK+X5)<br/>人手关键点检测：[handLMKs](https://developer.d-robotics.cc/tros_doc/boxs/body/hand_lmk_detection?v=3.5.0&p=RDK+X5)<br/>手势识别：[gestureDet](https://developer.d-robotics.cc/tros_doc/boxs/body/hand_gesture_detection?v=3.5.0&p=RDK+X5) | fastrcnn：125.21 fps<br/>handLMKs：948 fps<br/>gestureDet：1252.44 fps |
 
 ## 识别流程
 

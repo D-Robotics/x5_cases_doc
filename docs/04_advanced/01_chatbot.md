@@ -10,7 +10,7 @@ sidebar_position: 1
 
 |硬件要求 | 模型选择 | 性能 Benchmark |
 |:---|:---|:---|
-| RDK X5<br/>USB 音箱/有线耳机 | LLM：[Qwen2.5-1.5b](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF)<br/>ASR：[SenseVoice](https://github.com/lovemefan/SenseVoice.cpp)<br/>KWS：[zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#sherpa-onnx-kws-zipformer-wenetspeech-3-3m-2024-01-01-chinese)<br/>TTS：[Matcha](https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/matcha.html#matcha-icefall-zh-baker-chinese-1-female-speaker) | Qwen2.5-1.5b：Prefill 22.5TPS/s Gen 5.3TPS/s （8 核 CPU）<br/>ASR：RTF 0.52（8 核 CPU）<br/>KWS：RTF 0.2（单核 CPU）<br/>TTS："你好我是地瓜机器人" 生成耗时：780ms（8 核 CPU） |
+| RDK X5<br/>USB 音箱/有线耳机 | LLM：[Qwen2.5-1.5B](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF)<br/>ASR：[SenseVoice](https://github.com/lovemefan/SenseVoice.cpp)<br/>KWS：[Zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#sherpa-onnx-kws-zipformer-wenetspeech-3-3m-2024-01-01-chinese)<br/>TTS：[Matcha](https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/matcha.html#matcha-icefall-zh-baker-chinese-1-female-speaker) | Qwen2.5-1.5B：Prefill 22.5TPS/s Gen 5.3TPS/s （8 核 CPU）<br/>ASR：RTF 0.52（8 核 CPU）<br/>KWS：RTF 0.2（单核 CPU）<br/>TTS："你好我是地瓜机器人" 生成耗时：780ms（8 核 CPU） |
 
 
 ## 硬件连接
