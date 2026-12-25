@@ -87,6 +87,11 @@ const config = {
       src: "https://hm.baidu.com/hm.js?24dd63cad43b63889ea6bede5fd1ab9e",
       async: true,
     },
+    // 站内自定义事件埋点（search / search-miss / nav-click / cross-product / outbound）
+    {
+      src: `${resolvedBaseUrl}js/umami-events.js`,
+      defer: true,
+    },
     // Dify：仅加载配置脚本；embed.min.js 在 body 就绪后由 dify-config.js 动态注入
 
   ],
