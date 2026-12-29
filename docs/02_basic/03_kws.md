@@ -11,7 +11,7 @@ KWS（Keyword Spotting，关键词唤醒）即关键词检测技术，是一种�
 
 |硬件要求 | 模型选择 | 性能 Benchmark |
 |:---|:---|:---|
-| RDK X5<br/>USB 音箱/有线耳机 | [zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#sherpa-onnx-kws-zipformer-wenetspeech-3-3m-2024-01-01-chinese) | 识别关键词：你好地瓜<br/>RTF（inference_time_seconds/audio_seconds）：0.2（单核 CPU） |
+| RDK X5<br/>USB 音箱/有线耳机 | [Zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#sherpa-onnx-kws-zipformer-wenetspeech-3-3m-2024-01-01-chinese) | 识别关键词：你好地瓜<br/>RTF（inference_time_seconds/audio_seconds）：0.2（单核 CPU） |
 
 
 ## 硬件连接
@@ -64,7 +64,7 @@ cmake --build build -j6
 
 - 该功能获取麦克风输入，进行 KWS，请在安静的环境中体验，建议使用带去噪的音频设备。
 - 关键词列表见案例代码：kws_demo_cpp/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords_raw.txt
-- 自定义关键词方法见 [zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#id3) 。
+- 自定义关键词方法见 [Zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#id3) 。
 - 运行时指定音频设备请参考 [Earphone 音频口](../01_getting_started/06_earphone.md#查看设备) 章节。
 
 :::

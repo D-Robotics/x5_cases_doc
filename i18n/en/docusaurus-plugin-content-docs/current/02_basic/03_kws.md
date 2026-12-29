@@ -11,7 +11,7 @@ KWS (Keyword Spotting) detects a specific wake word or keyword in real time. AI 
 
 | Hardware | Model | Performance benchmark |
 |:---|:---|:---|
-| RDK X5<br/>USB speaker / wired headset | [zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#sherpa-onnx-kws-zipformer-wenetspeech-3-3m-2024-01-01-chinese) | Keyword: 你好地瓜 (Hello D-Robotics)<br/>RTF (inference_time_seconds/audio_seconds): 0.2 (single-core CPU) |
+| RDK X5<br/>USB speaker / wired headset | [Zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#sherpa-onnx-kws-zipformer-wenetspeech-3-3m-2024-01-01-chinese) | Keyword: 你好地瓜 (Hello D-Robotics)<br/>RTF (inference_time_seconds/audio_seconds): 0.2 (single-core CPU) |
 
 
 ## Hardware Connection
@@ -64,7 +64,7 @@ cmake --build build -j6
 
 - This feature captures microphone input for KWS. Try it in a quiet environment. A noise-canceling audio device is recommended.
 - The keyword list is in the sample code: `kws_demo_cpp/sherpa-onnx-kws-zipformer-wenetspeech-3.3M-2024-01-01/keywords_raw.txt`
-- For custom keywords, see [zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#id3).
+- For custom keywords, see [Zipformer](https://k2-fsa.github.io/sherpa/onnx/kws/pretrained_models/index.html#id3).
 - To specify the audio device at runtime, see [Earphone Audio Jack](../01_getting_started/06_earphone.md#check-the-device).
 
 :::
